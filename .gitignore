@@ -1,0 +1,9 @@
+# Sensitive / local environment files
+wp-config.php
+local-xdebuginfo.php
+wp-content/debug.log
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
